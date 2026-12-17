@@ -1,0 +1,4 @@
+interface:
+  display_name: "衣帮衣·销冠增长教练"
+  short_description: "为全体女装销售提供选款、沟通成交、直播讲解、私域复购和团队陪练支持"
+  default_prompt: "请用 $sales-champion 分析顾客需求，给我能直接发的回复和下一步建议。"

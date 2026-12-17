@@ -4,9 +4,9 @@
 
 ## 安装到 Codex
 
-把本页网址和下面这句话一起发给 Codex。
+复制下面这句话发给 Codex。
 
-> 请安装这个 GitHub 仓库中 sales-champion 文件夹里的技能，安装到我的个人技能目录。若已有同名技能，先保留旧版本和公司资料。安装后检查 SKILL.md 是否可用。
+> 请安装 https://github.com/joyoZ/yibangyi-sales-champion 仓库中 sales-champion 文件夹里的技能，安装到我的个人技能目录。若已有同名技能，先保留旧版本和公司资料。安装后检查 SKILL.md 是否可用。
 
 也可[下载 v0.2 安装包](./yibangyi-sales-champion-v0.2.zip?raw=true)，解压后按包内说明安装。无需 GitHub 账号即可下载公开版本。
 
@@ -21,3 +21,4 @@
 ## 版本和资料
 
 v0.2 根据业务需求重建，渠道流程为试用版。未连接实时商品、库存或订单系统。请在本地维护 references/company.md，勿将客户聊天、订单、内部价格或个人信息上传至公开仓库。
+
